@@ -21,7 +21,7 @@ Signup page with image
 
 
 
-Map with location marked
+Map with location marked with the help of emulator
 ![](https://github.com/SaiTejasweeReddy/ASE_labAssignment5/blob/master/Documentation/map1.PNG)
 
 
